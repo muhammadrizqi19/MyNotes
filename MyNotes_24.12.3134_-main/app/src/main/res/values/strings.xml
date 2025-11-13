@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+    <string name="home">Home</string>
+    <string name="about">About</string>
+    <string name="my_name">Novan Karesa Imawan</string>
+    <string name="my_nim">24.12.3096</string>
+</resources>
